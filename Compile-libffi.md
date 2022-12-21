@@ -44,7 +44,10 @@ $ cd arc
 $ module load qemu
 $ module load arc_gcc_linux
 $ export ARC_TOOLCHAIN_INSTALL_DIR=/opt/arc_gcc_linux/20220926
-$ ../../source/configure CC=arc-linux-gnu-gcc CXX=arc-linux-gnu-g++ --host=arc --prefix=/home/<user>/libffi/install/arc
+$ ../../source/configure CC=arc-linux-gnu-gcc                      \
+                         CXX=arc-linux-gnu-g++                     \
+                         --host=arc                                \
+                         --prefix=/home/<user>/libffi/install/arc
 $ make
 $ make install
 $ make check
