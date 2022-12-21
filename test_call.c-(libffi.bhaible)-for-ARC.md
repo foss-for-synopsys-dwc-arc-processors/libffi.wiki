@@ -7,11 +7,11 @@ void ABI_ATTR v_v (void);
 ```
 
 ```
-nargs=0
-argtypes={}
-rtype=&ffi_type_void
-args={}
-bytes=0
+cif.nargs=0
+cif.argtypes={}
+cif.rtype=&ffi_type_void
+cif.args={}
+cif.bytes=0
 
 regs:
   empty
