@@ -1,5 +1,3 @@
-# Compile libffi
-
 ### 1. Create libffi directory
 
 ```shell
