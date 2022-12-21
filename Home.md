@@ -1,1 +1,1 @@
-[Compile libffi](wiki/Compile-libffi)
+- [Compile libffi](wiki/Compile-libffi)
