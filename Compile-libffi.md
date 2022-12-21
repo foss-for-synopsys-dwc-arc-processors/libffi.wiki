@@ -6,7 +6,7 @@ $ mkdir libffi
 $ cd libffi
 ```
 
-### 2. Clone repo
+# 2. Clone repo
 
 ```shell
 # /home/<user>/libffi
@@ -15,7 +15,7 @@ $ cd source
 $ git checkout nuno_arc_wip
 ```
 
-### 3. Run autogen
+# 3. Run autogen
 
 ```shell
 # /home/<user>/libffi/source
@@ -24,7 +24,7 @@ $ ./autogen.sh
 $ module unload autotools/autoconf/2.71
 ```
 
-### 4. Create build directory
+# 4. Create build directory
 
 ```shell
 # /home/<user>/libffi/source
@@ -33,7 +33,7 @@ $ mkdir build
 $ cd build
 ```
 
-### 5. Compile, Install and Test
+# 5. Compile, Install and Test
 
 - ARC
 
