@@ -1,4 +1,4 @@
-### 1. Create libffi directory
+# 1. Create libffi directory
 
 ```shell
 $ cd /home/<user>
