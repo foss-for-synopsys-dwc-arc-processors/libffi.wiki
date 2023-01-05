@@ -3,4 +3,5 @@
 - [3. libffi Internals](wiki/3.-libffi-Internals)
 - [4. test-call.c (libffi.bhaible)](wiki/4.-test-call.c-(libffi.bhaible))
 - [5. test_callback.c (libffi.bhaible)](wiki/5.-test_callback.c-(libffi.bhaible))
-- [6. CIF - test_call.c (libffi.bhaible)](wiki/6.-CIF---test_call.c-(libffi.bhaible)])
+- [6. CIF - test_call.c (libffi.bhaible)](wiki/6.-CIF---test_call.c-(libffi.bhaible))
+- [7. ffi_call_asm](wiki/7.-ffi_call_asm)
