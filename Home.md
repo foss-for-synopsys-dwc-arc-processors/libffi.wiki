@@ -5,3 +5,4 @@
 - [5. test_callback.c (libffi.bhaible)](wiki/5.-test_callback.c-(libffi.bhaible))
 - [6. CIF - test_call.c (libffi.bhaible)](wiki/6.-CIF---test_call.c-(libffi.bhaible))
 - [7. ffi_call_asm](wiki/7.-ffi_call_asm)
+- [8. ffi_closure_asm](wiki/8.-ffi_closure_asm)
