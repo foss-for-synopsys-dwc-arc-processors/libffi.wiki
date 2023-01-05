@@ -53,6 +53,24 @@ $ make install
 $ make check
 ```
 
+- ARC32
+
+```shell
+# /home/<user>/libffi/build
+$ mkdir arc32
+$ cd arc32
+$ module load qemu
+$ module load arc32_gcc_linux
+$ export ARC_TOOLCHAIN_INSTALL_DIR=/opt/arc32_gcc_linux/20220926
+$ ../../source/configure CC=arc32-linux-gnu-gcc                      \
+                         CXX=arc32-linux-gnu-g++                     \
+                         --host=arc                                  \
+                         --prefix=/home/<user>/libffi/install/arc32
+$ make
+$ make install
+$ make check
+```
+
 - ARC64
 
 ```shell
