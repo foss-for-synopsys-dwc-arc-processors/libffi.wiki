@@ -61,7 +61,7 @@ $ mkdir arc32
 $ cd arc32
 $ module load qemu
 $ module load arc32_gcc_linux
-$ export ARC_TOOLCHAIN_INSTALL_DIR=/opt/arc32_gcc_linux/20220926
+$ export ARC32_TOOLCHAIN_INSTALL_DIR=/opt/arc32_gcc_linux/20220926
 $ ../../source/configure CC=arc32-linux-gnu-gcc                      \
                          CXX=arc32-linux-gnu-g++                     \
                          --host=arc                                  \
